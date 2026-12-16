@@ -1,0 +1,333 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://thetherapyeffect.ca/#website",
+      "url": "https://thetherapyeffect.ca/",
+      "name": "The Therapy Effect",
+      "description": "Virtual psychotherapy and online counselling across Ontario.",
+      "inLanguage": "en-CA",
+      "publisher": {
+        "@id": "https://thetherapyeffect.ca/#practice",
+        "openingHoursSpecification": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "08:00",
+          "closes": "22:00"
+        },
+        "priceRange": "$0–$199.99",
+        "currenciesAccepted": "CAD",
+        "paymentAccepted": "E-transfer, credit card, debit card"
+      }
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://thetherapyeffect.ca/#practice",
+      "name": "The Therapy Effect",
+      "url": "https://thetherapyeffect.ca/",
+      "slogan": "Real talk therapy by video, anywhere in Ontario. Evenings and weekends, with someone who gets where you’re coming from.",
+      "image": "https://thetherapyeffect.ca/og.jpg",
+      "email": "info@thetherapyeffect.ca",
+      "telephone": "+1-437-545-1397",
+      "areaServed": [
+        {
+          "@type": "AdministrativeArea",
+          "name": "Ontario, Canada"
+        },
+        {
+          "@type": "City",
+          "name": "Toronto"
+        },
+        {
+          "@type": "City",
+          "name": "Mississauga"
+        },
+        {
+          "@type": "City",
+          "name": "Brampton"
+        },
+        {
+          "@type": "City",
+          "name": "Vaughan"
+        },
+        {
+          "@type": "City",
+          "name": "Markham"
+        },
+        {
+          "@type": "City",
+          "name": "Oakville"
+        },
+        {
+          "@type": "City",
+          "name": "Hamilton"
+        },
+        {
+          "@type": "City",
+          "name": "Burlington"
+        },
+        {
+          "@type": "City",
+          "name": "Kitchener"
+        },
+        {
+          "@type": "City",
+          "name": "Waterloo"
+        },
+        {
+          "@type": "City",
+          "name": "Guelph"
+        },
+        {
+          "@type": "City",
+          "name": "London"
+        },
+        {
+          "@type": "City",
+          "name": "Windsor"
+        },
+        {
+          "@type": "City",
+          "name": "Ottawa"
+        },
+        {
+          "@type": "City",
+          "name": "Kingston"
+        },
+        {
+          "@type": "City",
+          "name": "Barrie"
+        },
+        {
+          "@type": "City",
+          "name": "St. Catharines"
+        },
+        {
+          "@type": "City",
+          "name": "Oshawa"
+        },
+        {
+          "@type": "City",
+          "name": "Sudbury"
+        },
+        {
+          "@type": "City",
+          "name": "Thunder Bay"
+        }
+      ],
+      "sameAs": [
+        "https://www.instagram.com/thetherapyeffect/",
+        "https://www.tiktok.com/@TheTherapyEffect"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressRegion": "ON",
+        "addressCountry": "CA"
+      },
+      "founder": {
+        "@id": "https://thetherapyeffect.ca/#omer"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Virtual psychotherapy in Ontario",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Anxiety support",
+              "areaServed": "Ontario, Canada",
+              "provider": {
+                "@id": "https://thetherapyeffect.ca/#practice",
+                "openingHoursSpecification": {
+                  "@type": "OpeningHoursSpecification",
+                  "dayOfWeek": [
+                    "Monday",
+                    "Tuesday",
+                    "Wednesday",
+                    "Thursday",
+                    "Friday",
+                    "Saturday",
+                    "Sunday"
+                  ],
+                  "opens": "08:00",
+                  "closes": "22:00"
+                },
+                "priceRange": "$0–$199.99",
+                "currenciesAccepted": "CAD",
+                "paymentAccepted": "E-transfer, credit card, debit card"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Depression support",
+              "areaServed": "Ontario, Canada",
+              "provider": {
+                "@id": "https://thetherapyeffect.ca/#practice",
+                "openingHoursSpecification": {
+                  "@type": "OpeningHoursSpecification",
+                  "dayOfWeek": [
+                    "Monday",
+                    "Tuesday",
+                    "Wednesday",
+                    "Thursday",
+                    "Friday",
+                    "Saturday",
+                    "Sunday"
+                  ],
+                  "opens": "08:00",
+                  "closes": "22:00"
+                },
+                "priceRange": "$0–$199.99",
+                "currenciesAccepted": "CAD",
+                "paymentAccepted": "E-transfer, credit card, debit card"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Child and youth psychotherapy",
+              "areaServed": "Ontario, Canada",
+              "provider": {
+                "@id": "https://thetherapyeffect.ca/#practice",
+                "openingHoursSpecification": {
+                  "@type": "OpeningHoursSpecification",
+                  "dayOfWeek": [
+                    "Monday",
+                    "Tuesday",
+                    "Wednesday",
+                    "Thursday",
+                    "Friday",
+                    "Saturday",
+                    "Sunday"
+                  ],
+                  "opens": "08:00",
+                  "closes": "22:00"
+                },
+                "priceRange": "$0–$199.99",
+                "currenciesAccepted": "CAD",
+                "paymentAccepted": "E-transfer, credit card, debit card"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Adult psychotherapy",
+              "areaServed": "Ontario, Canada",
+              "provider": {
+                "@id": "https://thetherapyeffect.ca/#practice",
+                "openingHoursSpecification": {
+                  "@type": "OpeningHoursSpecification",
+                  "dayOfWeek": [
+                    "Monday",
+                    "Tuesday",
+                    "Wednesday",
+                    "Thursday",
+                    "Friday",
+                    "Saturday",
+                    "Sunday"
+                  ],
+                  "opens": "08:00",
+                  "closes": "22:00"
+                },
+                "priceRange": "$0–$199.99",
+                "currenciesAccepted": "CAD",
+                "paymentAccepted": "E-transfer, credit card, debit card"
+              }
+            }
+          }
+        ]
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "priceRange": "$0–$199.99",
+      "currenciesAccepted": "CAD",
+      "paymentAccepted": "E-transfer, credit card, debit card"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://thetherapyeffect.ca/#omer",
+      "name": "Omer Berih",
+      "honorificSuffix": "MSW, RSW",
+      "jobTitle": "Registered Social Worker and Psychotherapist",
+      "url": "https://thetherapyeffect.ca/about",
+      "image": "https://thetherapyeffect.ca/images/omer.jpg",
+      "worksFor": {
+        "@id": "https://thetherapyeffect.ca/#practice",
+        "openingHoursSpecification": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "08:00",
+          "closes": "22:00"
+        },
+        "priceRange": "$0–$199.99",
+        "currenciesAccepted": "CAD",
+        "paymentAccepted": "E-transfer, credit card, debit card"
+      },
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Wilfrid Laurier University"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Sheridan College"
+        }
+      ],
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "OCSWSSW registration number",
+        "value": "862474"
+      },
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "Registered Social Worker (RSW)",
+        "recognizedBy": {
+          "@type": "Organization",
+          "name": "Ontario College of Social Workers and Social Service Workers"
+        }
+      },
+      "sameAs": [
+        "https://www.psychologytoday.com/ca/therapists/omer-berih-brampton-on/1892948",
+        "https://headsupguys.org/therapist/omer-berih/",
+        "https://counsellingconnections.ca/therapist/86a52343-0d92-4bdd-b654-7c976d46e430"
+      ]
+    }
+  ]
+}

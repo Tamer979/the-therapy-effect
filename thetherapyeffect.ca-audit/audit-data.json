@@ -1,0 +1,526 @@
+{
+  "meta": {
+    "domain": "thetherapyeffect.ca",
+    "url": "https://thetherapyeffect.ca/",
+    "audit_date": "2026-12-16",
+    "pages_crawled": 12,
+    "html_pages": 19,
+    "sitemap_urls": 19,
+    "data_sources": [
+      "crawl_site (live)",
+      "page_checks --file (new build, 19 pages)",
+      "agentic_check (live)",
+      "WebSearch"
+    ],
+    "unavailable": [
+      "GSC",
+      "GA4",
+      "CrUX",
+      "PageSpeed (keyless quota exceeded)",
+      "DataForSEO",
+      "Bing Webmaster"
+    ]
+  },
+  "summary": {
+    "health_score": 70.9,
+    "business_type": "Local Service: virtual-only psychotherapy practice (Ontario-wide, no public address)",
+    "top_findings": [
+      "Search engines and AI assistants don't recognise Omer or the practice by name",
+      "No share image and identical share titles on every page",
+      "4 over-long titles and keyword-stuffed titles",
+      "Wrong image preloaded on the home page",
+      "5 orphan pages"
+    ],
+    "quick_wins": [
+      "Apply site-v2 titles/descriptions",
+      "Per-page share tags + og.jpg",
+      "Schema credential/hours/sameAs",
+      "llms.txt",
+      "Fix Psychology Today title and IFHP/interpreter line"
+    ]
+  },
+  "categories": [
+    {
+      "name": "Technical SEO",
+      "score": 75,
+      "weight": 22,
+      "what_works": [
+        "HTTPS with HSTS; http redirects permanently (308)",
+        "Server-rendered HTML: content visible without JavaScript (846 words)",
+        "robots.txt allows all; sitemap lists all 19 pages",
+        "Unique canonical on every page"
+      ],
+      "findings": [
+        {
+          "title": "www redirect is temporary",
+          "severity": "Medium",
+          "description": "www.thetherapyeffect.ca returns 307 to the apex.",
+          "recommendation": "Make it a 301/308 in Vercel/Cloudflare.",
+          "effort": "Low",
+          "surface": "Hosting/DNS",
+          "verify_check": "curl -I https://www.thetherapyeffect.ca/ shows 301 or 308"
+        },
+        {
+          "title": "Thin security headers",
+          "severity": "Low",
+          "description": "Only Strict-Transport-Security is sent; no X-Content-Type-Options, Referrer-Policy or CSP.",
+          "recommendation": "Add the three headers at the host.",
+          "effort": "Low",
+          "surface": "Hosting/DNS",
+          "verify_check": "curl -I shows the headers"
+        },
+        {
+          "title": "5 orphan pages",
+          "severity": "Medium",
+          "description": "/black-clients, /newcomers, /mens-therapy, /job-loss-stress and /start have no internal links (live crawl reached 12 of 16 pages).",
+          "recommendation": "Link them from relevant pages (owner deferred niche links; decide).",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Crawl reaches all sitemap URLs"
+        },
+        {
+          "title": "New pages had no sitemap date",
+          "severity": "Low",
+          "description": "3 new URLs lacked lastmod.",
+          "recommendation": "Fixed in site-v2: all pages dated 2026-12-16.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "sitemap.xml has 19 lastmod"
+        }
+      ]
+    },
+    {
+      "name": "Content Quality",
+      "score": 78,
+      "weight": 23,
+      "what_works": [
+        "Outcome-led, plain-language copy",
+        "Unique titles and descriptions on all pages",
+        "3 new concern pages (anxiety, low mood, burnout) of 520-580 words with FAQs",
+        "Registration number and education on the About page"
+      ],
+      "findings": [
+        {
+          "title": "Methods not named",
+          "severity": "Medium",
+          "description": "No page names a therapy method (CBT etc.); competitors list them and AI answers cite them.",
+          "recommendation": "Confirm methods with Omer and add one line each to concern pages.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Methods visible on /anxiety-therapy"
+        },
+        {
+          "title": "Start page is thin",
+          "severity": "Low",
+          "description": "/start has 129 words; it is a short booking landing page.",
+          "recommendation": "Keep as a landing page; exclude from SEO focus or noindex if used only for ads.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "n/a"
+        }
+      ]
+    },
+    {
+      "name": "On-Page SEO",
+      "score": 70,
+      "weight": 20,
+      "what_works": [
+        "One H1 per page, no skipped heading levels",
+        "All images have alt text"
+      ],
+      "findings": [
+        {
+          "title": "4 titles over 60 characters, home description over 160",
+          "severity": "Medium",
+          "description": "black-clients (65), burnout (65), depression (67), newcomers (61); home description 177.",
+          "recommendation": "Fixed in site-v2 (fixes/04-titles-and-descriptions.csv).",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "page_checks.py shows no title/description length findings"
+        },
+        {
+          "title": "Titles stuffed with 'Virtual Therapy Ontario'",
+          "severity": "Medium",
+          "description": "12 titles end in the same phrase; several descriptions read 'for virtual therapy Ontario'.",
+          "recommendation": "Search phrase first, plain words (applied in site-v2).",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Titles match CSV"
+        }
+      ]
+    },
+    {
+      "name": "Schema / Structured Data",
+      "score": 65,
+      "weight": 10,
+      "what_works": [
+        "WebSite, ProfessionalService, Person, OfferCatalog, BreadcrumbList and FAQPage present and valid JSON"
+      ],
+      "findings": [
+        {
+          "title": "Credential, hours and profiles missing from schema",
+          "severity": "Medium",
+          "description": "Person had no registration identifier, credential or sameAs; practice had no hours or price range.",
+          "recommendation": "Added in site-v2 (fixes/01-person-and-practice-schema.jsonld), facts from the site only.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Rich Results Test shows no errors"
+        }
+      ]
+    },
+    {
+      "name": "Performance (CWV)",
+      "score": 75,
+      "weight": 10,
+      "what_works": [
+        "Static HTML, single CSS file, responsive WebP images with width/height"
+      ],
+      "findings": [
+        {
+          "title": "Wrong image preloaded on home",
+          "severity": "Medium",
+          "description": "Home preloads /images/omer.jpg (100 KB) shown at 56px; the hero image is not preloaded. Not measured: PageSpeed keyless quota exceeded.",
+          "recommendation": "Preload hero-800.webp and use omer-320.webp for the avatar (applied in site-v2).",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "PageSpeed Insights mobile LCP element is the hero image"
+        }
+      ]
+    },
+    {
+      "name": "AI Search Readiness",
+      "score": 45,
+      "weight": 10,
+      "what_works": [
+        "Content readable without JavaScript",
+        "No AI crawlers blocked"
+      ],
+      "findings": [
+        {
+          "title": "Entity not recognised",
+          "severity": "High",
+          "description": "Searching 'The Therapy Effect Omer Berih therapist Ontario' returned no result about him or the practice.",
+          "recommendation": "Consistent facts across Psychology Today and directories, Person schema with sameAs, llms.txt.",
+          "effort": "Medium",
+          "surface": "Off-Site Accounts",
+          "verify_check": "Re-run the 6 grounding queries on 2027-01-15"
+        },
+        {
+          "title": "No llms.txt",
+          "severity": "Low",
+          "description": "/llms.txt returns 404.",
+          "recommendation": "Draft in fixes/03-llms.txt (applied in site-v2).",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "GET /llms.txt returns 200"
+        }
+      ]
+    },
+    {
+      "name": "Images",
+      "score": 80,
+      "weight": 5,
+      "what_works": [
+        "Alt text on every image",
+        "WebP versions with srcset"
+      ],
+      "findings": [
+        {
+          "title": "No share image",
+          "severity": "Medium",
+          "description": "og:image missing on all 19 pages (the original pointed to an old grok.me address); every page shared the same og:title.",
+          "recommendation": "Per-page og tags and og.jpg (applied in site-v2).",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Share preview shows image and page title"
+        }
+      ]
+    }
+  ],
+  "keyword_opportunities": {
+    "data_source": "WebSearch (zero-paid-tool fallback)",
+    "note": "Monthly search volume is unmeasured without a paid keyword tool or GSC.",
+    "items": [
+      {
+        "keyword": "therapy with interpreter Ontario",
+        "cluster": "Language access",
+        "intent": "Commercial",
+        "est_difficulty": "Low",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not in top 10 (WebSearch)",
+        "serp_features": [],
+        "recommended_action": "Optimize existing URL",
+        "target_url": "https://thetherapyeffect.ca/interpreter"
+      },
+      {
+        "keyword": "Tigrinya therapist Ontario",
+        "cluster": "Language access",
+        "intent": "Commercial",
+        "est_difficulty": "Low",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not in top 10 (WebSearch)",
+        "serp_features": [],
+        "recommended_action": "Add language mention / page",
+        "target_url": "https://thetherapyeffect.ca/interpreter"
+      },
+      {
+        "keyword": "IFHP therapist Ontario",
+        "cluster": "Newcomers",
+        "intent": "Commercial",
+        "est_difficulty": "Low",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not in top 10 (WebSearch)",
+        "serp_features": [],
+        "recommended_action": "Optimize existing URL",
+        "target_url": "https://thetherapyeffect.ca/newcomers"
+      },
+      {
+        "keyword": "Black Muslim therapist Ontario online",
+        "cluster": "Identity",
+        "intent": "Commercial",
+        "est_difficulty": "Medium",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not in top 10 (WebSearch)",
+        "serp_features": [],
+        "recommended_action": "Optimize existing URL",
+        "target_url": "https://thetherapyeffect.ca/black-clients"
+      },
+      {
+        "keyword": "online therapist Brampton evenings weekends",
+        "cluster": "Local",
+        "intent": "Commercial",
+        "est_difficulty": "High",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not in top 10 (WebSearch)",
+        "serp_features": [],
+        "recommended_action": "Honest city page later",
+        "target_url": "https://thetherapyeffect.ca/"
+      },
+      {
+        "keyword": "anxiety therapy online Ontario",
+        "cluster": "Concern",
+        "intent": "Commercial",
+        "est_difficulty": "High",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not in top 10 (WebSearch)",
+        "serp_features": [],
+        "recommended_action": "New page (built)",
+        "target_url": "https://thetherapyeffect.ca/anxiety-therapy"
+      },
+      {
+        "keyword": "burnout therapy Ontario",
+        "cluster": "Concern",
+        "intent": "Commercial",
+        "est_difficulty": "Medium",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not in top 10 (WebSearch)",
+        "serp_features": [],
+        "recommended_action": "New page (built)",
+        "target_url": "https://thetherapyeffect.ca/burnout-therapy"
+      }
+    ]
+  },
+  "ai_readiness": {
+    "summary": "Content is server-rendered and crawlable; entity not recognised by name; llms.txt missing on live.",
+    "score": 45,
+    "citability_score": 60,
+    "agentic_fraction": "",
+    "llms_txt": "Missing",
+    "crawlers": {
+      "all": "allowed (falls through to *)"
+    }
+  },
+  "assistant_visibility": {
+    "tested_date": "2026-12-16",
+    "recheck_date": "2027-01-15",
+    "method": "Search & Entity Grounding Check (WebSearch Proxy)",
+    "disclaimer": "Point-in-time directional snapshot; answers vary by model, session and location.",
+    "queries": [
+      {
+        "query": "The Therapy Effect Omer Berih therapist Ontario",
+        "query_type": "Brand",
+        "appeared": false,
+        "domain_cited": false,
+        "sources_cited": [
+          "psychologytoday.com"
+        ],
+        "factual_errors": "None"
+      },
+      {
+        "query": "Black Muslim therapist online Ontario",
+        "query_type": "Category",
+        "appeared": false,
+        "domain_cited": false,
+        "sources_cited": [
+          "psychologytoday.com"
+        ],
+        "factual_errors": "None"
+      },
+      {
+        "query": "therapist with interpreter Tigrinya Arabic Ontario online therapy",
+        "query_type": "Use-Case",
+        "appeared": false,
+        "domain_cited": false,
+        "sources_cited": [
+          "psychologytoday.com"
+        ],
+        "factual_errors": "None"
+      },
+      {
+        "query": "therapist that accepts IFHP Ontario psychotherapy refugee",
+        "query_type": "Use-Case",
+        "appeared": false,
+        "domain_cited": false,
+        "sources_cited": [
+          "psychologytoday.com"
+        ],
+        "factual_errors": "None"
+      },
+      {
+        "query": "online therapist Brampton evenings weekends registered social worker",
+        "query_type": "Category",
+        "appeared": false,
+        "domain_cited": false,
+        "sources_cited": [
+          "psychologytoday.com"
+        ],
+        "factual_errors": "None"
+      },
+      {
+        "query": "virtual therapy Ontario anxiety free 15 minute consultation $120 session",
+        "query_type": "Category",
+        "appeared": false,
+        "domain_cited": false,
+        "sources_cited": [
+          "psychologytoday.com"
+        ],
+        "factual_errors": "None"
+      }
+    ]
+  },
+  "fix_kit": {
+    "fixes_dir": "fixes/",
+    "unconfirmed_facts": [
+      "TO CONFIRM: languages in Psychology Today 'I also speak' field",
+      "TO CONFIRM: Google Business Profile eligibility for online-only practice",
+      "TO CONFIRM: Black Mental Health Canada / Lumino Health profile URLs",
+      "TO CONFIRM: named therapy methods"
+    ],
+    "files": [
+      {
+        "filename": "01-person-and-practice-schema.jsonld",
+        "type": "jsonld",
+        "title": "Person + practice JSON-LD",
+        "target": "Every page <head>",
+        "impact": "High",
+        "effort": "Low",
+        "ready_to_paste": false
+      },
+      {
+        "filename": "03-llms.txt",
+        "type": "txt",
+        "title": "llms.txt",
+        "target": "/llms.txt",
+        "impact": "Medium",
+        "effort": "Low",
+        "ready_to_paste": false
+      },
+      {
+        "filename": "04-titles-and-descriptions.csv",
+        "type": "csv",
+        "title": "Titles and descriptions",
+        "target": "All pages",
+        "impact": "High",
+        "effort": "Low",
+        "ready_to_paste": false
+      },
+      {
+        "filename": "05-copy-and-offsite.md",
+        "type": "md",
+        "title": "Off-site and hosting edits",
+        "target": "Psychology Today, directories, host",
+        "impact": "High",
+        "effort": "Medium",
+        "ready_to_paste": false
+      }
+    ]
+  },
+  "limitations": [
+    "New build audited from files (the crawler refuses localhost); live site crawled separately (12 of 16 pages reachable by links).",
+    "No Google API key: PageSpeed/CrUX field data unavailable; performance score is inferred, not measured.",
+    "No GSC/GA4/DataForSEO/Bing credentials: no traffic, indexation, keyword volume or backlink data.",
+    "Reddit not accessed."
+  ],
+  "recheck": {
+    "target_date": "2027-01-15",
+    "checks": [
+      "Re-run the 6 grounding queries",
+      "Rich Results Test on home and /about",
+      "page_checks on all pages",
+      "curl -I www redirect and headers"
+    ]
+  },
+  "action_plan": {
+    "phases": [
+      {
+        "name": "Phase 1: Critical Fixes",
+        "timeframe": "Week 1",
+        "items": [
+          "Approve site-v2 SEO fixes",
+          "Psychology Today title, IFHP/interpreter line, language field"
+        ]
+      },
+      {
+        "name": "Phase 2: High-Impact Improvements",
+        "timeframe": "Weeks 2-3",
+        "items": [
+          "Go live; submit sitemap to Google Search Console and Bing",
+          "www 301 + security headers",
+          "Directory fact consistency"
+        ]
+      },
+      {
+        "name": "Phase 3: Content & Authority",
+        "timeframe": "Month 2",
+        "items": [
+          "Interpreter/language page per top language",
+          "Name methods on concern pages",
+          "Link orphan pages"
+        ]
+      },
+      {
+        "name": "Phase 4: Monitoring & Iteration",
+        "timeframe": "Ongoing",
+        "items": [
+          "30-day recheck 2027-01-15"
+        ]
+      }
+    ]
+  },
+  "artifacts": {
+    "findings_dir": "findings/",
+    "screenshots_dir": "screenshots/",
+    "fixes_dir": "fixes/"
+  }
+}

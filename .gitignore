@@ -1,0 +1,8 @@
+# Local backups and try-out builds (git history replaces them)
+site-v1-backup/
+site-pre-seo-backup/
+site-v2/
+# Local-only
+__pycache__/
+.claude/settings.local.json
+.vercel

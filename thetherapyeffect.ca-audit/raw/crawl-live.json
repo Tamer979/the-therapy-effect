@@ -1,0 +1,549 @@
+{
+  "meta": {
+    "start_url": "https://thetherapyeffect.ca/",
+    "canonical_host": "thetherapyeffect.ca",
+    "pages_crawled": 12,
+    "max_pages": 40,
+    "robots_skipped": 0,
+    "robots_status": "ok",
+    "robots_http_status": 200,
+    "robots_error": null,
+    "crawl_blocked_reason": null,
+    "errors_count": 0,
+    "sitemap_urls_count": 16,
+    "depth_limited": false,
+    "rate_limited": false,
+    "truncated": false,
+    "crawl_complete": true
+  },
+  "summary": {
+    "status_counts": {
+      "200": 11,
+      "404": 1
+    },
+    "duplicate_titles": [],
+    "duplicate_descriptions": [],
+    "duplicate_h1s": [],
+    "missing_titles": [],
+    "missing_descriptions": [],
+    "thin_pages_under_300w": [
+      "https://thetherapyeffect.ca/expect"
+    ],
+    "redirect_chains": [],
+    "broken_internal_links": [
+      {
+        "source_url": "https://thetherapyeffect.ca/",
+        "target_url": "https://thetherapyeffect.ca/cdn-cgi/l/email-protection",
+        "status": 404
+      },
+      {
+        "source_url": "https://thetherapyeffect.ca/about",
+        "target_url": "https://thetherapyeffect.ca/cdn-cgi/l/email-protection",
+        "status": 404
+      },
+      {
+        "source_url": "https://thetherapyeffect.ca/contact",
+        "target_url": "https://thetherapyeffect.ca/cdn-cgi/l/email-protection",
+        "status": 404
+      },
+      {
+        "source_url": "https://thetherapyeffect.ca/expect",
+        "target_url": "https://thetherapyeffect.ca/cdn-cgi/l/email-protection",
+        "status": 404
+      },
+      {
+        "source_url": "https://thetherapyeffect.ca/faq",
+        "target_url": "https://thetherapyeffect.ca/cdn-cgi/l/email-protection",
+        "status": 404
+      },
+      {
+        "source_url": "https://thetherapyeffect.ca/fees",
+        "target_url": "https://thetherapyeffect.ca/cdn-cgi/l/email-protection",
+        "status": 404
+      },
+      {
+        "source_url": "https://thetherapyeffect.ca/interpreter",
+        "target_url": "https://thetherapyeffect.ca/cdn-cgi/l/email-protection",
+        "status": 404
+      },
+      {
+        "source_url": "https://thetherapyeffect.ca/privacy",
+        "target_url": "https://thetherapyeffect.ca/cdn-cgi/l/email-protection",
+        "status": 404
+      },
+      {
+        "source_url": "https://thetherapyeffect.ca/referrals",
+        "target_url": "https://thetherapyeffect.ca/cdn-cgi/l/email-protection",
+        "status": 404
+      },
+      {
+        "source_url": "https://thetherapyeffect.ca/resources",
+        "target_url": "https://thetherapyeffect.ca/cdn-cgi/l/email-protection",
+        "status": 404
+      },
+      {
+        "source_url": "https://thetherapyeffect.ca/services",
+        "target_url": "https://thetherapyeffect.ca/cdn-cgi/l/email-protection",
+        "status": 404
+      }
+    ],
+    "orphan_urls": [
+      "https://thetherapyeffect.ca/black-clients",
+      "https://thetherapyeffect.ca/job-loss-stress",
+      "https://thetherapyeffect.ca/mens-therapy",
+      "https://thetherapyeffect.ca/newcomers",
+      "https://thetherapyeffect.ca/start"
+    ],
+    "orphans_verified": true,
+    "unverified_orphan_candidates": [],
+    "uncrawled_sitemap_urls": [
+      "https://thetherapyeffect.ca/black-clients",
+      "https://thetherapyeffect.ca/job-loss-stress",
+      "https://thetherapyeffect.ca/mens-therapy",
+      "https://thetherapyeffect.ca/newcomers",
+      "https://thetherapyeffect.ca/start"
+    ],
+    "ai_directive_pages": [],
+    "top_linked_pages": [
+      {
+        "url": "https://thetherapyeffect.ca/cdn-cgi/l/email-protection",
+        "inlinks": 11
+      },
+      {
+        "url": "https://thetherapyeffect.ca/",
+        "inlinks": 10
+      },
+      {
+        "url": "https://thetherapyeffect.ca/about",
+        "inlinks": 10
+      },
+      {
+        "url": "https://thetherapyeffect.ca/contact",
+        "inlinks": 10
+      },
+      {
+        "url": "https://thetherapyeffect.ca/expect",
+        "inlinks": 10
+      },
+      {
+        "url": "https://thetherapyeffect.ca/faq",
+        "inlinks": 10
+      },
+      {
+        "url": "https://thetherapyeffect.ca/fees",
+        "inlinks": 10
+      },
+      {
+        "url": "https://thetherapyeffect.ca/interpreter",
+        "inlinks": 10
+      },
+      {
+        "url": "https://thetherapyeffect.ca/privacy",
+        "inlinks": 10
+      },
+      {
+        "url": "https://thetherapyeffect.ca/referrals",
+        "inlinks": 10
+      }
+    ],
+    "least_linked_pages": [
+      {
+        "url": "https://thetherapyeffect.ca/",
+        "inlinks": 10
+      },
+      {
+        "url": "https://thetherapyeffect.ca/about",
+        "inlinks": 10
+      },
+      {
+        "url": "https://thetherapyeffect.ca/contact",
+        "inlinks": 10
+      },
+      {
+        "url": "https://thetherapyeffect.ca/expect",
+        "inlinks": 10
+      },
+      {
+        "url": "https://thetherapyeffect.ca/faq",
+        "inlinks": 10
+      },
+      {
+        "url": "https://thetherapyeffect.ca/fees",
+        "inlinks": 10
+      },
+      {
+        "url": "https://thetherapyeffect.ca/interpreter",
+        "inlinks": 10
+      },
+      {
+        "url": "https://thetherapyeffect.ca/privacy",
+        "inlinks": 10
+      },
+      {
+        "url": "https://thetherapyeffect.ca/referrals",
+        "inlinks": 10
+      },
+      {
+        "url": "https://thetherapyeffect.ca/resources",
+        "inlinks": 10
+      }
+    ]
+  },
+  "pages": [
+    {
+      "url": "https://thetherapyeffect.ca/",
+      "final_url": "https://thetherapyeffect.ca/",
+      "status": 200,
+      "depth": 0,
+      "redirect_hops": 0,
+      "title": "Virtual Psychotherapy Ontario | The Therapy Effect",
+      "title_len": 50,
+      "meta_description": "Virtual psychotherapy across Ontario for adults, children and youth. Omer Berih, MSW, RSW offers compassionate, accessible and culturally responsive support.",
+      "desc_len": 157,
+      "h1": [
+        "Virtual Psychotherapy in Ontario for Adults, Children and Youth"
+      ],
+      "h1_count": 1,
+      "word_count": 717,
+      "canonical": "https://thetherapyeffect.ca/",
+      "inlinks": 10,
+      "outlinks": 11,
+      "images_total": 4,
+      "images_content_total": 4,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "Person",
+        "ProfessionalService",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://thetherapyeffect.ca/about",
+      "final_url": "https://thetherapyeffect.ca/about",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Omer Berih, MSW, RSW | Virtual Therapy Ontario",
+      "title_len": 46,
+      "meta_description": "I am Omer Berih, MSW, RSW. I offer culturally responsive virtual therapy in Ontario for adults, youth and children.",
+      "desc_len": 115,
+      "h1": [
+        "Meet Omer"
+      ],
+      "h1_count": 1,
+      "word_count": 484,
+      "canonical": "https://thetherapyeffect.ca/about",
+      "inlinks": 10,
+      "outlinks": 11,
+      "images_total": 2,
+      "images_content_total": 2,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "Person",
+        "ProfessionalService",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://thetherapyeffect.ca/cdn-cgi/l/email-protection",
+      "final_url": "https://thetherapyeffect.ca/cdn-cgi/l/email-protection",
+      "status": 404,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": null,
+      "title_len": 0,
+      "meta_description": null,
+      "desc_len": 0,
+      "h1": [],
+      "h1_count": 0,
+      "word_count": 0,
+      "canonical": null,
+      "inlinks": 11,
+      "outlinks": 0,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://thetherapyeffect.ca/contact",
+      "final_url": "https://thetherapyeffect.ca/contact",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Book a Consultation | Virtual Therapy Ontario",
+      "title_len": 45,
+      "meta_description": "Book a free 15-minute consultation for virtual therapy Ontario with Omer Berih, MSW, RSW.",
+      "desc_len": 89,
+      "h1": [
+        "Take the first step"
+      ],
+      "h1_count": 1,
+      "word_count": 301,
+      "canonical": "https://thetherapyeffect.ca/contact",
+      "inlinks": 10,
+      "outlinks": 11,
+      "images_total": 1,
+      "images_content_total": 1,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "Person",
+        "ProfessionalService",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://thetherapyeffect.ca/expect",
+      "final_url": "https://thetherapyeffect.ca/expect",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "What to Expect | Virtual Therapy Ontario",
+      "title_len": 40,
+      "meta_description": "What to expect from virtual therapy Ontario: a free 15-minute consultation, a 60-minute assessment and 45-minute online counselling sessions.",
+      "desc_len": 141,
+      "h1": [
+        "What to expect"
+      ],
+      "h1_count": 1,
+      "word_count": 269,
+      "canonical": "https://thetherapyeffect.ca/expect",
+      "inlinks": 10,
+      "outlinks": 11,
+      "images_total": 1,
+      "images_content_total": 1,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "Person",
+        "ProfessionalService",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://thetherapyeffect.ca/faq",
+      "final_url": "https://thetherapyeffect.ca/faq",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "FAQs | Virtual Therapy Ontario",
+      "title_len": 30,
+      "meta_description": "Online counselling Ontario questions: fees, insurance, virtual appointments, cancellations and interpreter-supported virtual therapy.",
+      "desc_len": 133,
+      "h1": [
+        "Frequently asked questions"
+      ],
+      "h1_count": 1,
+      "word_count": 734,
+      "canonical": "https://thetherapyeffect.ca/faq",
+      "inlinks": 10,
+      "outlinks": 11,
+      "images_total": 1,
+      "images_content_total": 1,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Person",
+        "ProfessionalService",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://thetherapyeffect.ca/fees",
+      "final_url": "https://thetherapyeffect.ca/fees",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Therapy Fees | Virtual Therapy Ontario",
+      "title_len": 38,
+      "meta_description": "Online counselling Ontario costs: a free consultation, a $199.99 assessment and $119.99 sessions. Coverage depends on your plan.",
+      "desc_len": 128,
+      "h1": [
+        "Psychotherapy fees in Ontario"
+      ],
+      "h1_count": 1,
+      "word_count": 377,
+      "canonical": "https://thetherapyeffect.ca/fees",
+      "inlinks": 10,
+      "outlinks": 11,
+      "images_total": 1,
+      "images_content_total": 1,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "Person",
+        "ProfessionalService",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://thetherapyeffect.ca/interpreter",
+      "final_url": "https://thetherapyeffect.ca/interpreter",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Interpreter Support | Virtual Therapy Ontario",
+      "title_len": 45,
+      "meta_description": "Interpreter support for virtual therapy in Ontario in Arabic, Farsi, Tigrinya, Amharic, Hindi, Punjabi, Hausa and Yoruba.",
+      "desc_len": 121,
+      "h1": [
+        "Your language should not be a barrier to accessing support."
+      ],
+      "h1_count": 1,
+      "word_count": 379,
+      "canonical": "https://thetherapyeffect.ca/interpreter",
+      "inlinks": 10,
+      "outlinks": 11,
+      "images_total": 1,
+      "images_content_total": 1,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "Person",
+        "ProfessionalService",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://thetherapyeffect.ca/privacy",
+      "final_url": "https://thetherapyeffect.ca/privacy",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Privacy | Virtual Therapy Ontario",
+      "title_len": 33,
+      "meta_description": "Privacy, confidentiality and appointment policies for virtual therapy Ontario at The Therapy Effect.",
+      "desc_len": 100,
+      "h1": [
+        "Privacy, confidentiality and client policies"
+      ],
+      "h1_count": 1,
+      "word_count": 483,
+      "canonical": "https://thetherapyeffect.ca/privacy",
+      "inlinks": 10,
+      "outlinks": 11,
+      "images_total": 1,
+      "images_content_total": 1,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "Person",
+        "ProfessionalService",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://thetherapyeffect.ca/referrals",
+      "final_url": "https://thetherapyeffect.ca/referrals",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Referrals | Virtual Therapy Ontario",
+      "title_len": 35,
+      "meta_description": "Physicians, schools and agencies can refer clients to me for virtual therapy Ontario. Omer Berih, MSW, RSW.",
+      "desc_len": 107,
+      "h1": [
+        "Partner with The Therapy Effect"
+      ],
+      "h1_count": 1,
+      "word_count": 357,
+      "canonical": "https://thetherapyeffect.ca/referrals",
+      "inlinks": 10,
+      "outlinks": 11,
+      "images_total": 1,
+      "images_content_total": 1,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "Person",
+        "ProfessionalService",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://thetherapyeffect.ca/resources",
+      "final_url": "https://thetherapyeffect.ca/resources",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Resources | Virtual Therapy Ontario",
+      "title_len": 35,
+      "meta_description": "Short notes on anxiety, youth mental health and virtual therapy Ontario, plus crisis contacts. Not a substitute for care.",
+      "desc_len": 121,
+      "h1": [
+        "A few things worth knowing before you begin"
+      ],
+      "h1_count": 1,
+      "word_count": 681,
+      "canonical": "https://thetherapyeffect.ca/resources",
+      "inlinks": 10,
+      "outlinks": 11,
+      "images_total": 1,
+      "images_content_total": 1,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "Person",
+        "ProfessionalService",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://thetherapyeffect.ca/services",
+      "final_url": "https://thetherapyeffect.ca/services",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Virtual Therapy Ontario | Psychotherapy Services",
+      "title_len": 48,
+      "meta_description": "Virtual therapy in Ontario for anxiety, low mood, children and youth, newcomers and more. Online counselling with Omer Berih, MSW, RSW.",
+      "desc_len": 135,
+      "h1": [
+        "Psychotherapy services"
+      ],
+      "h1_count": 1,
+      "word_count": 741,
+      "canonical": "https://thetherapyeffect.ca/services",
+      "inlinks": 10,
+      "outlinks": 11,
+      "images_total": 1,
+      "images_content_total": 1,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "ItemList",
+        "Person",
+        "ProfessionalService",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    }
+  ]
+}

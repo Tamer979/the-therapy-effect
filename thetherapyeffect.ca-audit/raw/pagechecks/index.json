@@ -1,0 +1,121 @@
+{
+  "url": "https://thetherapyeffect.ca/",
+  "source": "file",
+  "status_code": null,
+  "headers_available": false,
+  "facts": {
+    "title": "Virtual Psychotherapy Ontario | The Therapy Effect",
+    "title_length": 50,
+    "title_count": 1,
+    "meta_description": "Feel like yourself again. Virtual therapy for adults, youth and children anywhere in Ontario, including Toronto, Mississauga, Brampton, Hamilton and Ottawa. Free 15-minute call.",
+    "meta_description_length": 177,
+    "h1": [
+      "Feel like yourself again. Sleep better, worry less, and stop carrying it alone."
+    ],
+    "h1_count": 1,
+    "heading_level_skips": 0,
+    "template_heading_level_skips": 0,
+    "canonical": "https://thetherapyeffect.ca/",
+    "canonical_status": "self",
+    "canonical_note": null,
+    "meta_robots": "robots: index, follow",
+    "x_robots_tag": null,
+    "x_robots_other_agents": [],
+    "hreflang_count": 0,
+    "lang": "en-CA",
+    "has_doctype": true,
+    "meta_charset": "utf-8",
+    "header_charset": null,
+    "has_viewport": true,
+    "images": {
+      "total": 3,
+      "content_total": 3,
+      "control_total": 0,
+      "decorative_total": 0,
+      "missing_alt": 0,
+      "control_missing_alt": 0,
+      "decorative_missing_alt": 0,
+      "empty_alt": 1,
+      "missing_dimensions": 0,
+      "first_image_lazy": false
+    },
+    "links": {
+      "total": 47,
+      "without_text": 0,
+      "generic_anchor": 0,
+      "http_on_https": 0
+    },
+    "mixed_content": 0,
+    "url": {
+      "length": 28,
+      "query_params": []
+    },
+    "html_bytes": 28632,
+    "dom": {
+      "nodes": 302,
+      "max_depth": 11,
+      "max_children": 23,
+      "widest_element": "head"
+    },
+    "open_graph": {
+      "og:title": "The Therapy Effect",
+      "og:description": "Virtual psychotherapy and online counselling across Ontario. Your healing journey starts here.",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:locale": "en_CA"
+    },
+    "jsonld_blocks": 2,
+    "jsonld_invalid": 0,
+    "word_count": 770,
+    "words_measured": true,
+    "title_relevance": 0.6,
+    "description_relevance": 1.0
+  },
+  "findings": [
+    {
+      "id": "meta-description-too-long",
+      "severity": "Medium",
+      "message": "The meta description is longer than 160 characters and may be truncated in results. This is a display heuristic, not a published search engine limit.",
+      "evidence": "177 characters: Feel like yourself again. Virtual therapy for adults, youth and children anywhere in Ontario, including Toronto, Mississauga, Brampton, Hamilton and Ottawa. Free 15-minute call."
+    },
+    {
+      "id": "missing-og-image",
+      "severity": "Low",
+      "message": "The page has no og:image, so shared links show no preview image.",
+      "evidence": "og:title is present, og:image is not"
+    }
+  ],
+  "not_checked": [
+    {
+      "id": "noindex-header",
+      "reason": "no response headers were supplied"
+    },
+    {
+      "id": "charset-mismatch",
+      "reason": "no response headers were supplied"
+    }
+  ],
+  "thresholds": {
+    "title_min_chars": 30,
+    "title_max_chars": 60,
+    "meta_description_min_chars": 120,
+    "meta_description_max_chars": 160,
+    "url_max_chars": 100,
+    "html_max_bytes": 2000000,
+    "thin_content_min_words": 200,
+    "dom_max_depth": 32,
+    "dom_max_children": 60,
+    "title_relevance_min": 0.3,
+    "description_relevance_min": 0.2,
+    "relevance_min_words": 50,
+    "evidence_max_chars": 200
+  },
+  "summary": {
+    "Critical": 0,
+    "High": 0,
+    "Medium": 1,
+    "Low": 1,
+    "total": 2,
+    "checks_run": 47
+  }
+}

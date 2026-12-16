@@ -1,0 +1,21 @@
+/about                 w= 573 in=18 t= 46 d=115 h1=1 skip=False noalt=0 canon_ok=True | Omer Berih, MSW, RSW | Virtual Therapy Ontario
+/anxiety-therapy       w= 581 in= 3 t= 54 d=136 h1=1 skip=False noalt=0 canon_ok=True | Anxiety Therapy Online in Ontario | The Therapy Effect
+/black-clients         w= 413 in= 0 t= 65 d=136 h1=1 skip=False noalt=0 canon_ok=True | Virtual Therapy for Black Clients in Ontario | The Ther
+/burnout-therapy       w= 526 in= 3 t= 65 d=125 h1=1 skip=False noalt=0 canon_ok=True | Burnout and Stress Therapy Online in Ontario | The Ther
+/contact               w= 322 in=18 t= 45 d= 89 h1=1 skip=False noalt=0 canon_ok=True | Book a Consultation | Virtual Therapy Ontario
+/depression-therapy    w= 540 in= 3 t= 67 d=129 h1=1 skip=False noalt=0 canon_ok=True | Therapy for Low Mood and Depression in Ontario | The Th
+/expect                w= 290 in=18 t= 40 d=141 h1=1 skip=False noalt=0 canon_ok=True | What to Expect | Virtual Therapy Ontario
+/faq                   w=1167 in=18 t= 30 d=133 h1=1 skip=False noalt=0 canon_ok=True | FAQs | Virtual Therapy Ontario
+/fees                  w= 409 in=18 t= 38 d=128 h1=1 skip=False noalt=0 canon_ok=True | Therapy Fees | Virtual Therapy Ontario
+/                      w= 760 in=18 t= 50 d=177 h1=1 skip=False noalt=0 canon_ok=True | Virtual Psychotherapy Ontario | The Therapy Effect
+/interpreter           w= 422 in=18 t= 45 d=121 h1=1 skip=False noalt=0 canon_ok=True | Interpreter Support | Virtual Therapy Ontario
+/job-loss-stress       w= 430 in= 0 t= 46 d=149 h1=1 skip=False noalt=0 canon_ok=True | Job Loss Counselling | Virtual Therapy Ontario
+/mens-therapy          w= 438 in= 0 t= 55 d=140 h1=1 skip=False noalt=0 canon_ok=True | Virtual Therapy for Men in Ontario | The Therapy Effect
+/newcomers             w= 430 in= 0 t= 61 d=142 h1=1 skip=False noalt=0 canon_ok=True | Virtual Therapy for Newcomers in Ontario | The Therapy 
+/privacy               w= 498 in=18 t= 33 d=100 h1=1 skip=False noalt=0 canon_ok=True | Privacy | Virtual Therapy Ontario
+/referrals             w= 379 in=18 t= 35 d=107 h1=1 skip=False noalt=0 canon_ok=True | Referrals | Virtual Therapy Ontario
+/resources             w= 703 in=18 t= 35 d=121 h1=1 skip=False noalt=0 canon_ok=True | Resources | Virtual Therapy Ontario
+/services              w= 736 in=18 t= 48 d=135 h1=1 skip=False noalt=0 canon_ok=True | Virtual Therapy Ontario | Psychotherapy Services
+/start                 w= 129 in= 0 t= 36 d=140 h1=1 skip=False noalt=0 canon_ok=True | Start Here | Virtual Therapy Ontario
+dup titles []
+dup descs []

@@ -1,0 +1,118 @@
+{
+  "url": "https://thetherapyeffect.ca/start",
+  "source": "file",
+  "status_code": null,
+  "headers_available": false,
+  "facts": {
+    "title": "Start Online Therapy in Ontario | The Therapy Effect",
+    "title_length": 52,
+    "title_count": 1,
+    "meta_description": "Book a free 15-minute call for online therapy in Ontario with Omer Berih, MSW, RSW. For adults, youth and children.",
+    "meta_description_length": 115,
+    "h1": [
+      "Virtual therapy in Ontario"
+    ],
+    "h1_count": 1,
+    "heading_level_skips": 0,
+    "template_heading_level_skips": 0,
+    "canonical": "https://thetherapyeffect.ca/start",
+    "canonical_status": "self",
+    "canonical_note": null,
+    "meta_robots": "robots: index, follow",
+    "x_robots_tag": null,
+    "x_robots_other_agents": [],
+    "hreflang_count": 0,
+    "lang": "en-CA",
+    "has_doctype": true,
+    "meta_charset": "utf-8",
+    "header_charset": null,
+    "has_viewport": true,
+    "images": {
+      "total": 1,
+      "content_total": 1,
+      "control_total": 0,
+      "decorative_total": 0,
+      "missing_alt": 0,
+      "control_missing_alt": 0,
+      "decorative_missing_alt": 0,
+      "empty_alt": 0,
+      "missing_dimensions": 0,
+      "first_image_lazy": false
+    },
+    "links": {
+      "total": 4,
+      "without_text": 0,
+      "generic_anchor": 0,
+      "http_on_https": 0
+    },
+    "mixed_content": 0,
+    "url": {
+      "length": 33,
+      "query_params": []
+    },
+    "html_bytes": 11237,
+    "dom": {
+      "nodes": 60,
+      "max_depth": 8,
+      "max_children": 25,
+      "widest_element": "head"
+    },
+    "open_graph": {
+      "og:title": "Start Online Therapy in Ontario | The Therapy Effect",
+      "og:description": "Book a free 15-minute call for online therapy in Ontario with Omer Berih, MSW, RSW. For adults, youth and children.",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:locale": "en_CA",
+      "og:url": "https://thetherapyeffect.ca/start",
+      "og:type": "website",
+      "og:image": "https://thetherapyeffect.ca/og.jpg"
+    },
+    "jsonld_blocks": 2,
+    "jsonld_invalid": 0,
+    "word_count": 116,
+    "words_measured": true,
+    "title_relevance": 0.6,
+    "description_relevance": 0.93
+  },
+  "findings": [
+    {
+      "id": "thin-content",
+      "severity": "Medium",
+      "message": "The page has fewer than 200 words of visible body text. Google has no minimum word count, so this is not a ranking rule. Check that the page fully answers what a visitor came for.",
+      "evidence": "116 words of visible body text"
+    }
+  ],
+  "not_checked": [
+    {
+      "id": "noindex-header",
+      "reason": "no response headers were supplied"
+    },
+    {
+      "id": "charset-mismatch",
+      "reason": "no response headers were supplied"
+    }
+  ],
+  "thresholds": {
+    "title_min_chars": 30,
+    "title_max_chars": 60,
+    "meta_description_min_chars": 120,
+    "meta_description_max_chars": 160,
+    "url_max_chars": 100,
+    "html_max_bytes": 2000000,
+    "thin_content_min_words": 200,
+    "dom_max_depth": 32,
+    "dom_max_children": 60,
+    "title_relevance_min": 0.3,
+    "description_relevance_min": 0.2,
+    "relevance_min_words": 50,
+    "evidence_max_chars": 200
+  },
+  "summary": {
+    "Critical": 0,
+    "High": 0,
+    "Medium": 1,
+    "Low": 0,
+    "total": 1,
+    "checks_run": 47
+  }
+}

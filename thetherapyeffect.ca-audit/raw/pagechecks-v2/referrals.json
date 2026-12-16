@@ -1,0 +1,124 @@
+{
+  "url": "https://thetherapyeffect.ca/referrals",
+  "source": "file",
+  "status_code": null,
+  "headers_available": false,
+  "facts": {
+    "title": "Referrals for Online Therapy in Ontario | The Therapy Effect",
+    "title_length": 60,
+    "title_count": 1,
+    "meta_description": "Referrals from schools, doctors, agencies and employers for online therapy anywhere in Ontario. Evening and weekend times, interpreters, IFHP accepted.",
+    "meta_description_length": 151,
+    "h1": [
+      "Partner with The Therapy Effect"
+    ],
+    "h1_count": 1,
+    "heading_level_skips": 0,
+    "template_heading_level_skips": 0,
+    "canonical": "https://thetherapyeffect.ca/referrals",
+    "canonical_status": "self",
+    "canonical_note": null,
+    "meta_robots": "robots: index, follow",
+    "x_robots_tag": null,
+    "x_robots_other_agents": [],
+    "hreflang_count": 0,
+    "lang": "en-CA",
+    "has_doctype": true,
+    "meta_charset": "utf-8",
+    "header_charset": null,
+    "has_viewport": true,
+    "images": {
+      "total": 1,
+      "content_total": 1,
+      "control_total": 0,
+      "decorative_total": 0,
+      "missing_alt": 0,
+      "control_missing_alt": 0,
+      "decorative_missing_alt": 0,
+      "empty_alt": 1,
+      "missing_dimensions": 0,
+      "first_image_lazy": false
+    },
+    "links": {
+      "total": 31,
+      "without_text": 0,
+      "generic_anchor": 0,
+      "http_on_https": 0
+    },
+    "mixed_content": 0,
+    "url": {
+      "length": 37,
+      "query_params": []
+    },
+    "html_bytes": 25456,
+    "dom": {
+      "nodes": 232,
+      "max_depth": 12,
+      "max_children": 25,
+      "widest_element": "head"
+    },
+    "open_graph": {
+      "og:title": "Referrals for Online Therapy in Ontario | The Therapy Effect",
+      "og:description": "Referrals from schools, doctors, agencies and employers for online therapy anywhere in Ontario. Evening and weekend times, interpreters, IFHP accepted.",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:locale": "en_CA",
+      "og:url": "https://thetherapyeffect.ca/referrals",
+      "og:type": "website",
+      "og:image": "https://thetherapyeffect.ca/og.jpg"
+    },
+    "jsonld_blocks": 2,
+    "jsonld_invalid": 0,
+    "word_count": 342,
+    "words_measured": true,
+    "title_relevance": 0.0,
+    "description_relevance": 0.13
+  },
+  "findings": [
+    {
+      "id": "title-not-reflected-in-content",
+      "severity": "Medium",
+      "message": "Most significant words of the title do not appear in the visible page text.",
+      "evidence": "0% of title terms found in the body; missing: effect, online, ontario, referrals, therapy"
+    },
+    {
+      "id": "description-not-reflected-in-content",
+      "severity": "Medium",
+      "message": "Most significant words of the meta description do not appear in the visible page text.",
+      "evidence": "13% of description terms found in the body; missing: accepted, anywhere, doctors, evening, ifhp, interpreters, online, ontario, referrals, schools, therapy, times, weekend"
+    }
+  ],
+  "not_checked": [
+    {
+      "id": "noindex-header",
+      "reason": "no response headers were supplied"
+    },
+    {
+      "id": "charset-mismatch",
+      "reason": "no response headers were supplied"
+    }
+  ],
+  "thresholds": {
+    "title_min_chars": 30,
+    "title_max_chars": 60,
+    "meta_description_min_chars": 120,
+    "meta_description_max_chars": 160,
+    "url_max_chars": 100,
+    "html_max_bytes": 2000000,
+    "thin_content_min_words": 200,
+    "dom_max_depth": 32,
+    "dom_max_children": 60,
+    "title_relevance_min": 0.3,
+    "description_relevance_min": 0.2,
+    "relevance_min_words": 50,
+    "evidence_max_chars": 200
+  },
+  "summary": {
+    "Critical": 0,
+    "High": 0,
+    "Medium": 2,
+    "Low": 0,
+    "total": 2,
+    "checks_run": 47
+  }
+}
