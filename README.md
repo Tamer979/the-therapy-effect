@@ -45,3 +45,15 @@ To try a new experiment without touching the main site, run `python -I tools/app
 `tools/seo_v2.py` (search titles and descriptions, share previews, structured data, llms.txt, sitemap dates, hero preload) now runs in every build. The audit report and fix kit are in `thetherapyeffect.ca-audit/`.
 
 **Undo:** the site from before these fixes is in `site-pre-seo-backup/`. To stop applying them, delete the `runpy.run_path(... "seo_v2.py" ...)` line in `tools/apply_changes.py` and rebuild.
+
+## Git and Vercel (Dec 16)
+
+- **GitHub (private):** https://github.com/Tamer979/the-therapy-effect. `main` = current site with GEO; `pre-geo` = the site before the GEO fixes.
+- **Vercel preview:** https://the-therapy-effect.vercel.app. Hidden from search engines (`X-Robots-Tag: noindex` in `site/vercel.json`); remove that header when it becomes the real site.
+- **Redeploy after changes:** run `python -I tools/apply_changes.py`, then:
+
+```powershell
+npx -y vercel@latest deploy --prod --yes --cwd site
+```
+
+- `site/.env.local` holds a Vercel token. It's excluded by `site/.gitignore` and `site/.vercelignore`; never remove those.
