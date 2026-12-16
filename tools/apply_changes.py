@@ -111,8 +111,8 @@ if NEW_PAGES:  # list the new pages in the sitemap
 # SEO/GEO audit fixes, approved Dec 16 (backup of the site before them: site-pre-seo-backup/)
 runpy.run_path(str(root / "tools" / "seo_v2.py"))["apply"](docs, site, log)
 
-if V2:  # try-out: GEO fixes (tools/geo_v2.py), main site/ untouched
-    runpy.run_path(str(root / "tools" / "geo_v2.py"))["apply"](docs, site, log)
+# GEO fixes, approved Dec 16 (the site before them is on git branch `pre-geo`)
+runpy.run_path(str(root / "tools" / "geo_v2.py"))["apply"](docs, site, log)
 
 # demo-only: "Show changes" toggle (remove before going live)
 TOGGLE = ('<style>html.show-changes span[data-chg]{background:#fff1a8;color:#1d2a24!important;box-shadow:0 0 0 3px #f5c400;border-radius:6px}html.show-changes :not(span)[data-chg]{outline:4px dashed #f5c400;outline-offset:-4px}'
