@@ -3,10 +3,10 @@ try-out build:  python -I tools/apply_changes.py v2  -> site-v2/
 Facts come only from the existing site (fees, hours, insurers, languages, registration #862474,
 directory listings). Called by apply_changes.py as apply(docs, site, log).
 """
-import json, re
+import json, pathlib, re
 
 SITE = "https://thetherapyeffect.ca"
-TODAY = "2026-12-16"
+TODAY = "2026-12-24"
 SEO = "SEO/GEO audit"
 
 # Search titles (60 characters max) and descriptions (160 max): search phrase first, plain words.
@@ -35,12 +35,8 @@ META = {
                 "How your privacy is protected: confidentiality and its limits, online sessions, consent and cancellation policies."),
     "start": ("Start Online Therapy in Ontario | The Therapy Effect",
               "Book a free 15-minute call for online therapy in Ontario with Omer Berih, MSW, RSW. For adults, youth and children."),
-    "black-clients": ("Therapy for Black Clients in Ontario | The Therapy Effect", None),
-    "newcomers": ("Therapy for Newcomers in Ontario | The Therapy Effect", None),
     "mens-therapy": ("Therapy for Men in Ontario | The Therapy Effect", None),
     "job-loss-stress": ("Job Loss Stress Counselling, Ontario | The Therapy Effect", None),
-    "depression-therapy": ("Depression Therapy Online in Ontario | The Therapy Effect", None),
-    "burnout-therapy": ("Burnout and Stress Therapy, Ontario | The Therapy Effect", None),
 }
 
 PERSON_ADD = {
@@ -60,6 +56,8 @@ PRACTICE_ADD = {
     "paymentAccepted": "E-transfer, credit card, debit card",
 }
 
+SERVICE_LINKS = "\n".join(f"- [{d['name']}]({SITE}/services/{d['slug']}): {d['line']}" for d in
+    json.loads((pathlib.Path(__file__).parent / "live_services.json").read_text(encoding="utf-8")))
 LLMS = f"""# The Therapy Effect
 
 > Online psychotherapy for adults, youth and children anywhere in Ontario, Canada, with Omer Berih, MSW, RSW, a Registered Social Worker (Ontario College of Social Workers and Social Service Workers, registration #862474). Video sessions only; clients must be in Ontario during the session.
@@ -67,9 +65,10 @@ LLMS = f"""# The Therapy Effect
 ## Key facts
 - Free 15-minute call. 60-minute first appointment $199.99. 45-minute sessions $119.99 (CAD).
 - Hours: 7 days a week, 8 a.m. to 10 p.m. Eastern Time, subject to availability.
-- Insurance: direct billing can be requested (Sun Life, Medavie Blue Cross, TELUS eClaims; coverage depends on the plan). Receipts provided. The Interim Federal Health Program (IFHP) is accepted.
-- Interpreter-supported therapy can be arranged: Arabic, Farsi, Tigrinya, Amharic, Hindi, Punjabi, Hausa, Yoruba and other languages; $24.99 per paid session.
-- No doctor's referral or diagnosis needed. Omer does not prescribe medication or give formal diagnoses.
+- Insurance: direct billing can be requested (Sun Life, Medavie Blue Cross, TELUS eClaims, GreenShield; coverage depends on the plan). Receipts provided.
+- Interim Federal Health Program (IFHP): accepted, with no out-of-pocket cost for covered sessions. IFHP pays 70% and Omer does not collect the 30% co-payment. Needs active IFHP coverage, a referral from a doctor or nurse practitioner, and approval from the program. Details: {SITE}/services/ifhp
+- Interpreter-supported therapy can be arranged: Arabic, Farsi, Tigrinya, Amharic, Hindi, Punjabi, Hausa, Yoruba and other languages; $24.99 per paid session. Interpreters are for the initial assessment and individual psychotherapy, not the free call.
+- No doctor's referral or diagnosis needed, except for IFHP. Omer does not prescribe medication or give formal diagnoses.
 - Not a crisis service: in danger call 911; call or text 988 for suicide crisis support.
 - Booking: https://thetherapyeffect.janeapp.com/ · Email: info@thetherapyeffect.ca · Phone: (437) 545-1397
 
@@ -77,13 +76,9 @@ LLMS = f"""# The Therapy Effect
 - [Home]({SITE}/): online therapy anywhere in Ontario
 - [Meet Omer Berih]({SITE}/about): background, education, registration
 - [Services]({SITE}/services): all areas of focus
-- [Anxiety therapy]({SITE}/anxiety-therapy)
-- [Low mood and depression]({SITE}/depression-therapy)
-- [Burnout and stress]({SITE}/burnout-therapy)
+{SERVICE_LINKS}
 - [Fees and insurance]({SITE}/fees)
 - [Interpreter support]({SITE}/interpreter)
-- [Therapy for newcomers]({SITE}/newcomers)
-- [Therapy for Black clients]({SITE}/black-clients)
 - [Therapy for men]({SITE}/mens-therapy)
 - [FAQ]({SITE}/faq)
 - [Referrals]({SITE}/referrals)
@@ -119,6 +114,8 @@ def _walk(node, fn):
 
 def apply(docs, site, log):
     esc = lambda t: t.replace("&", "&amp;").replace('"', "&quot;")
+    services = [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": re.search(r"<title>(.*?) \|", s).group(1), "url": f"{SITE}/{p}",
+                 "areaServed": "Ontario, Canada", "provider": {"@id": f"{SITE}/#practice"}}} for p, s in docs.items() if p.startswith("services/")]
     for page, s in docs.items():
         slug = "" if page == "index" else page
         url = f"{SITE}/{slug}"
@@ -139,23 +136,28 @@ def apply(docs, site, log):
         def fix(node):
             if node.get("@id") == f"{SITE}/#omer" and node.get("@type") == "Person":
                 node.update(PERSON_ADD)
-            if node.get("@id") == f"{SITE}/#practice":
+            if node.get("@id") == f"{SITE}/#practice" and "@type" in node:  # the practice itself, not links to it
                 node.update(PRACTICE_ADD)
+                if "hasOfferCatalog" in node:
+                    node["hasOfferCatalog"]["itemListElement"] = services
         s = _patch_jsonld(s, lambda d: _walk(d, fix))
-        if page in ("anxiety-therapy", "depression-therapy", "burnout-therapy") and '"BreadcrumbList"' not in s:
+        if page.startswith("services/"):
             crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
                 {"@type": "ListItem", "position": 1, "name": "The Therapy Effect", "item": f"{SITE}/"},
-                {"@type": "ListItem", "position": 2, "name": title.split(" | ")[0], "item": url}]}
+                {"@type": "ListItem", "position": 2, "name": "Services", "item": f"{SITE}/services"},
+                {"@type": "ListItem", "position": 3, "name": title.split(" | ")[0], "item": url}]}
             s = s.replace("</head>", '<script type="application/ld+json">' + json.dumps(crumbs, ensure_ascii=False) + "</script></head>", 1)
-        docs[page] = s
+        docs[page] = s.replace("Sun Life, Medavie Blue Cross and TELUS eClaims", "Sun Life, Medavie Blue Cross, TELUS eClaims and GreenShield")  # Omer added GreenShield
 
-    # home: preload the hero image (the real first big paint), not a 100 KB photo shown at 56px
-    h = docs["index"]
-    h = h.replace('<link rel="preload" as="image" href="/images/omer.jpg"/>',
-                  '<link rel="preload" as="image" href="/images/hero-800.webp" imagesrcset="/images/hero-800.webp 800w, /images/hero.webp 1600w" imagesizes="(min-width: 768px) 46vw, 100vw"/>')
-    h = h.replace('<img src="/images/omer.jpg" width="900" height="1200" alt="Omer Berih" class="size-14',
-                  '<img src="/images/omer-320.webp" width="900" height="1200" alt="Omer Berih" class="size-14')
-    docs["index"] = h
+    # home: preload the hero photo in the small modern format, not the 100 KB JPEG
+    old = '<link rel="preload" as="image" href="/images/omer.jpg"/>'
+    assert old in docs["index"]
+    docs["index"] = docs["index"].replace(old, '<link rel="preload" as="image" href="/images/omer.webp" imagesrcset="/images/omer-320.webp 320w, /images/omer.webp 640w" imagesizes="(min-width: 768px) 46vw, 100vw"/>')
+
+    # accessibility: mark the page's main content so screen readers can skip the logo and menu
+    for page in docs:
+        assert docs[page].count('<div id="main" class="flex-1">') == 1, page
+        docs[page] = docs[page].replace('<div id="main" class="flex-1">', '<div id="main" class="flex-1" role="main">')
 
     (site / "llms.txt").write_text(LLMS, encoding="utf-8")
     sm = (site / "sitemap.xml").read_text(encoding="utf-8")
@@ -164,11 +166,11 @@ def apply(docs, site, log):
     (site / "sitemap.xml").write_text(sm, encoding="utf-8")
 
     for label, why in [
-        ("SEO · Search titles and descriptions rewritten (19 pages)", "Search phrase first, 60 characters or less for titles and 160 for descriptions, no keyword stuffing like “virtual therapy Ontario”. Fixes the 4 over-long titles, the over-long home description and the Referrals mismatch the audit found."),
+        ("SEO · Search titles and descriptions rewritten (every page)", "Search phrase first, 60 characters or less for titles and 160 for descriptions, no keyword stuffing like “virtual therapy Ontario”. Fixes the 4 over-long titles, the over-long home description and the Referrals mismatch the audit found."),
         ("SEO · Share previews fixed on every page", "Shared links had no image and every page showed the same title. Each page now shares its own title, description, address and the site’s share image."),
         ("SEO · Structured data: registration #862474, credential, hours, prices, directory profiles", "Lets Google and AI assistants verify who Omer is. Searching his name returned nothing in the audit. Facts are only those already on the site."),
-        ("SEO · Faster home page: hero image preloaded, small photo for the 56px avatar", "The page preloaded a 100 KB photo shown as a tiny circle. The hero image now loads first."),
+        ("SEO · Faster home page: hero photo preloaded in a small format", "The page preloaded a 100 KB JPEG. It now preloads the 17 KB version of the hero photo."),
         ("SEO · New /llms.txt", "A plain summary for AI assistants: who, where, prices, hours, insurance, languages and booking. The live site returns 404 for it today."),
-        ("SEO · Sitemap: every page dated Dec 16, 2026", "The 3 new pages had no date, and every page changed, so search engines know to re-read them."),
+        ("SEO · Sitemap: every page dated Dec 24, 2026", "The new service pages had no date, and every page changed, so search engines know to re-read them."),
     ]:
         log.append({"n": len(log) + 1, "page": "*", "hits": 1, "label": label, "before": "", "after": "", "why": SEO + ": " + why, "highlight": False})

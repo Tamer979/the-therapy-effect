@@ -28,7 +28,7 @@ Open http://localhost:4321.
 ## How the copy differs from the live site
 
 - The live site is a Grok App Builder (TanStack/React) app. Its JavaScript was removed so the HTML files are the real source. Otherwise React would re-render the page and undo HTML edits.
-- `site/site.css` holds the design-review fixes (hand-written, not regenerated). `site/site.js` replaces the two things the JS did: the mobile menu, and the inquiry forms (they open an email to info@thetherapyeffect.ca, the same as the live site).
+- `site/site.css` holds the design-review fixes (hand-written, not regenerated). `site/site.js` replaces the two things the JS did: the mobile menu, and the inquiry forms (sent through Formspree; the one link to change is `FORM_LINK` at the top of `site/site.js`, currently a test account, so swap in Omer's before launch, then rerun `tools/grok_handoff.py`).
 - Styling is one Tailwind build: `site/assets/styles-gVotxKoG.css`. Tailwind classes that aren't already used somewhere on the site **won't exist** in that file. For new styles, add a `<style>` block or a small CSS file.
 - Booking buttons still go to the real Jane App page. Don't make test bookings.
 
@@ -48,6 +48,7 @@ To try a new experiment without touching the main site, run `python -I tools/app
 
 ## Git and Vercel (Dec 16)
 
+- **Publishing? Use https://github.com/Tamer979/therapy-effect-website**, the finished site only. This repository is the working copy: it has the demo pages (`site/before/`, `site/changes.html`) and is hidden from search engines.
 - **GitHub (private):** https://github.com/Tamer979/the-therapy-effect. `main` = current site with GEO; `pre-geo` = the site before the GEO fixes.
 - **Vercel preview:** https://the-therapy-effect.vercel.app. Hidden from search engines (`X-Robots-Tag: noindex` in `site/vercel.json`); remove that header when it becomes the real site.
 - **Redeploy after changes:** run `python -I tools/apply_changes.py`, then:
@@ -57,3 +58,10 @@ npx -y vercel@latest deploy --prod --yes --cwd site
 ```
 
 - `site/.env.local` holds a Vercel token. It's excluded by `site/.gitignore` and `site/.vercelignore`; never remove those.
+
+## Omer's service pages, IFHP and interpreters (Dec 23)
+
+- `/services/...` has one page per topic (14), using Omer's own text from his live site, saved in `tools/live_services.json`. The layout is `service_page()` in `tools/changes_v2.py`. These replace `/anxiety-therapy`, `/depression-therapy`, `/burnout-therapy`, `/newcomers` and `/black-clients`; `site/vercel.json` redirects the old addresses.
+- `/services/ifhp` lists the IFHP requirements. The rules come from canada.ca and the Medavie Blue Cross benefit grid (July 31, 2026). Check them again if IFHP changes.
+- IFHP wording: say "no out-of-pocket cost", never "free". IFHP pays 70% and Omer does not collect the other 30%.
+- Interpreters can only be requested for the initial assessment and individual psychotherapy, on the `/interpreter` form.

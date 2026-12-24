@@ -6,3 +6,6 @@ site-v2/
 __pycache__/
 .claude/settings.local.json
 .vercel
+# Built by tools/grok_handoff.py; the finished copy lives in Tamer979/therapy-effect-website
+grok-handoff/
+grok-handoff.zip

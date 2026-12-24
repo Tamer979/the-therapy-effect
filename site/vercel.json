@@ -1,5 +1,12 @@
 {
   "cleanUrls": true,
+  "redirects": [
+    { "source": "/anxiety-therapy", "destination": "/services/anxiety", "permanent": true },
+    { "source": "/depression-therapy", "destination": "/services/depression", "permanent": true },
+    { "source": "/burnout-therapy", "destination": "/services/burnout", "permanent": true },
+    { "source": "/newcomers", "destination": "/services/newcomers", "permanent": true },
+    { "source": "/black-clients", "destination": "/services/bipoc", "permanent": true }
+  ],
   "headers": [
     {
       "source": "/(.*)",

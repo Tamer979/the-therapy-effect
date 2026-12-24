@@ -65,7 +65,7 @@ for n, c in enumerate(CHANGES, 1):
                 old_j, new_j = json.dumps(before_raw, ensure_ascii=False)[1:-1], json.dumps(norm(c["new"]).replace("'", "’"), ensure_ascii=False)[1:-1]
                 s = re.sub(r'(<script type="application/ld\+json">)(.*?)(</script>)',
                            lambda m: m.group(1) + m.group(2).replace(old_j, new_j) + m.group(3), s, flags=re.S)
-        elif "section_with" in c:  # replace (or remove) the whole <section> whose text contains this
+        elif "section_with" in c:  # replace (or remove) the whole <section> or <header> whose text contains this
             want = norm(c["section_with"])
             def secsub(m):
                 global hits, before_raw
@@ -74,7 +74,7 @@ for n, c in enumerate(CHANGES, 1):
                 hits += 1
                 before_raw = before_raw or norm(re.sub(r"<[^>]+>", " ", m.group(0)))[:240] + "…"
                 return c["html_new"].replace("{chg}", f'{mark} id="chg-{n}"', 1).replace("{chg}", mark)
-            s = re.sub(r"<section\b[^>]*>.*?</section>", secsub, s, flags=re.S)
+            s = re.sub(r"<(section|header)\b[^>]*>.*?</\1>", secsub, s, flags=re.S)
         else:
             k = s.count(c["html_find"])
             hits += k
@@ -104,9 +104,18 @@ for np in NEW_PAGES:
     log.append({"n": len(log) + 1, "page": np["slug"], "hits": 1, "label": f"New page: /{np['slug']}", "before": "", "after": "",
                 "why": np["why"], "highlight": False})
 if NEW_PAGES:  # list the new pages in the sitemap
-    sm = (site / "sitemap.xml").read_text(encoding="utf-8")
+    sm = (root / "original" / "sitemap.xml").read_text(encoding="utf-8")  # start fresh so removed pages drop out
     add = "".join(f"  <url><loc>https://thetherapyeffect.ca/{np['slug']}</loc></url>\n" for np in NEW_PAGES if np["slug"] not in sm)
     (site / "sitemap.xml").write_text(sm.replace("</urlset>", add + "</urlset>"), encoding="utf-8")
+
+# pages that Omer's own service pages replace
+for p in _v2["REPLACED_PAGES"]:
+    del docs[p]
+    PAGES.remove(p)
+    (site / f"{p}.html").unlink()
+    sm = (site / "sitemap.xml").read_text(encoding="utf-8")
+    (site / "sitemap.xml").write_text(re.sub(rf"\s*<url>\s*<loc>https://thetherapyeffect.ca/{p}</loc>.*?</url>", "", sm, flags=re.S), encoding="utf-8")
+log = [e for e in log if e["page"] not in _v2["REPLACED_PAGES"]]
 
 # SEO/GEO audit fixes, approved Dec 16 (backup of the site before them: site-pre-seo-backup/)
 runpy.run_path(str(root / "tools" / "seo_v2.py"))["apply"](docs, site, log)
@@ -121,6 +130,7 @@ TOGGLE = ('<style>html.show-changes span[data-chg]{background:#fff1a8;color:#1d2
           '<script>(function(){var b=document.getElementById("chg-toggle"),h=document.documentElement;'
           'function set(on){h.classList.toggle("show-changes",on);b.textContent=on?"Hide changes":"Show changes";localStorage.chg=on?"1":""}'
           'set(localStorage.chg==="1"||location.search.indexOf("changes")>-1);b.onclick=function(){set(!h.classList.contains("show-changes"))}})()</script>')
+(site / "services").mkdir(exist_ok=True)
 for p, s in docs.items():
     (site / f"{p}.html").write_text(s.replace("</body>", TOGGLE + "</body>"), encoding="utf-8")
 
